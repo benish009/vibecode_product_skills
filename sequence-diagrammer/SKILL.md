@@ -194,12 +194,12 @@ These are real failure patterns. Read them before generating.
 
 ## Helpers
 
-### `scripts/scan_external_calls.sh`
+### `scan_external_calls.sh`
 
 Run this from the project root to surface candidate external interactions in one pass. It greps for common HTTP clients, DB drivers, queues, and caches. It does NOT generate the diagram — it gives you a list of things to investigate. Use it after step 1 (scope), to make step 3 (tracing) more thorough.
 
 ```bash
-bash scripts/scan_external_calls.sh <path-to-source-root>
+bash scan_external_calls.sh <path-to-source-root>
 ```
 
 Output: a categorized list of files and line numbers where external calls happen. Read each relevant hit before drafting.
